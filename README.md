@@ -2,7 +2,7 @@
 
 **Electrical Engineering student at UC Irvine** interested in embedded systems, robotics, and programming.
 
-I enjoy designing electronics, programming microcontrollers, building PCBs, and customizing hardware and software. Most of my projects live somewhere between hardware and code. I'm also a big fan of open source.
+I enjoy designing electronics, programming microcontrollers, building PCBs, and customizing hardware and software. Most of my projects live somewhere between hardware and code. I'm also a big fan of open source. 
 
 ---
 
